@@ -1,0 +1,4 @@
+guardrails-ai>=0.6
+# only needed for --llm gemma or GROUNDING=nli:
+transformers>=4.44
+torch
